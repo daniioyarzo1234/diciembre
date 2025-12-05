@@ -1,0 +1,225 @@
+main {
+  background: #b3b3ff;
+  background: radial-gradient(circle, rgba(179, 179, 255, 1) 0%, rgba(88, 108, 237, 1) 100%);
+
+  /* COLOR DE FONDO CON DEGRADE */
+}
+
+
+.img_logo {
+  display: flex;
+  /* EL DISPLAY:FLEX; PERMITE AL ELEMENTO SER FLEXIBLE, PODER MOVERLO A CONVENIENCIA */
+
+  align-items: center;
+  /* MOVIMIENTOS TRANSVERSALES, DEPENDEN DEL DISPLAY FLEX */
+
+  padding-right: 15em;
+  /* PADDING HACIA LA DERECHA*/
+}
+
+/*
+      Medidas Absolutas
+               Incluye píxeles (px), pulgadas (in), centímetros (cm) y milímetros (mm).
+               Destaca los píxeles como la unidad más común y precisa.
+               
+      Medidas Relativas
+               Abarca em, rem, porcentaje, unidades de viewport (vw, vh) y ch.
+               Proporciona breves descripciones para cada unidad relativa.
+*/
+
+
+.encabezado {
+  display: flex;
+  justify-content: center;
+  /* HORIZONTAL POR DEFECTO, AL MENOS QUE CAMBIE EL DISPLAY FLEX */
+
+  text-align: center;
+  /* ALINEA EL TEXTO */
+
+  padding: 15px;
+  /* ESPACIO ENTRE EL CONTENIDO Y EL BORDE DE LA CAJA */
+
+  background-color: rgb(51, 22, 179);
+  text-align: center;
+  color: #ffffff;
+  /* COLOR DE LA FUENTE DE TEXTO */
+
+  font-family: "Special Gothic Expanded One", sans-serif;
+  /* TIPOGRAFIA DEL TEXTO*/
+
+  font-weight: 400;
+  /* GROSOR D ELA FUENTE */
+
+  font-style: normal;
+  /* ESTILO DE FUENTE */
+
+  padding-right: 20em;
+}
+
+.animacion {
+  display: flex;
+  justify-content: center;
+  padding: 5px;
+  background-color: #6fb2e9;
+  text-align: center;
+  color: rgb(18, 33, 95);
+  font-family: "Special Gothic Expanded One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.animacion p {
+  margin: 2px;
+  /* ESPACIO QUE HAY FUERA DE LA CAJA, QUE LA SEPARA DE ELEMENTOS DE LA PAGINA */
+}
+
+.conteiner {
+  padding: 30px;
+  display: flex;
+  gap: 80px;
+  /* SEPARACION ENTRE ELEMENTOS DENTRO DE UN MISMO CONTENEDOR */
+  justify-content: center;
+}
+
+.logo {
+  width: 350px;
+  /* ANCHO DE UN ELEMENTO */
+
+  border-radius: 120em;
+  /* EL RADIO DEL BORDE */
+
+  margin-top: 60px;
+  /* MARGIN HACIA ARRIBA */
+
+  cursor: pointer;
+  /* CUANDO EL USUARIO PASA POR ENCIMA DEL ELEMENTO, CAMBIA EL CURSOR */
+
+  transition: transform 0.3s ease;
+  /* CUALQUIER CAMBIO EN TRANSFORM TARDARA EN COMENZAR 0.3 SEGUNDOS Y SE RALENTIZA AL FINAL */
+}
+
+.logo:hover {
+  /* ES EL PSEUDO-CLASE, PERMITE APLICAR EL TRANSFORM: SCALE (1.2) A LA CLASE .LOGO, LA CUAL VA A AGRANDARSE 20% DE SU TAMAÑO NATURAL */
+  transform: scale(1.2);
+
+}
+
+.video {
+  border-radius: 3em;
+}
+
+.card_info {
+  background: #020f9e;
+  background: radial-gradient(circle, rgba(2, 15, 158, 1) 0%, rgba(17, 132, 171, 1) 100%);
+
+  max-width: 850px;
+  /* ANCHO MAXIMO QUE PUEDE TENER UN ELEMENTO */
+
+  margin: 0 auto;
+  /* MARGEN SUPERIOR E INFERIOR A 0 Y MARGEN DERECHO E IZQUIERDO AUTOMATICO, CENTRADO EN HORIZONTAL */
+
+  border-radius: 2em;
+  display: flex;
+
+}
+
+.card_info img {
+  width: 90%;
+  /* ANCHO */
+  height: 100%;
+  /* ALTURA */
+
+  border-bottom-left-radius: 2em;
+  /* REDONDEA LA ESQUINA INFERIOR*/
+
+  border-top-left-radius: 2em;
+  /* REDONDEA LA ESQUINA SUPERIOR*/
+
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.card_info img:hover {
+  transform: scale(1.2);
+}
+
+.card_info p {
+  color: white;
+  text-align: center;
+  font-family: "Special Gothic Expanded One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.img1 {
+  width: 50%;
+
+}
+
+.p1 {
+  width: 50%;
+  display: flex;
+  align-items: center;
+}
+
+.titulo_talleres h3 {
+  margin-top: 35px;
+  font-family: "Special Gothic Expanded One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: rgb(30, 0, 161);
+  padding-left: 35px;
+  text-align: center;
+}
+
+.cardS {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  padding: 30px;
+  text-decoration: none;
+}
+
+.cardS img {
+  border-radius: 1em;
+}
+
+.cardS a {
+  color: #2100b4;
+  text-decoration: none;
+}
+
+.card1 {
+  font-family: "Special Gothic Expanded One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-decoration: none;
+  text-align: center;
+
+}
+
+.contenedor_card1 {
+  background-color: #71bcfa;
+  padding: 15px;
+  margin: 25px;
+  border-radius: 2em;
+
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.contenedor_card1:hover {
+  background-color: #8dff70;
+  transform: scale(1.2);
+}
+
+footer {
+  background-color: rgb(51, 22, 179);
+  color: #ffffff;
+  padding: 25px;
+  font-family: "Special Gothic Expanded One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  gap: 20px;
+  display: flex;
+}

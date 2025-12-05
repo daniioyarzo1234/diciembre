@@ -1,0 +1,117 @@
+main {
+    background: #b3b3ff;
+    background: radial-gradient(circle, rgba(179, 179, 255, 1) 0%, rgba(88, 108, 237, 1) 100%);
+}
+main img{
+    border-radius: 2em;
+    width: 300px;
+}
+
+.encabezado {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 15px;
+    background-color: rgb(51, 22, 179);
+    text-align: center;
+    color: #ffffff;
+    font-family: "Special Gothic Expanded One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    padding-right: 20em;
+} 
+
+.img_logo {
+    display: flex;
+    align-items: center;
+    padding-right: 20em;
+}
+
+.nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    background-color: #6fb2e9;
+
+    font-family: "Special Gothic Expanded One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+ul {
+    display: flex;
+    list-style: none;/* apariencia de la lista, sin*/
+    gap: 50px;
+    margin: 2px;
+}
+
+ul li a {
+    text-decoration: none;
+    color: rgb(18, 33, 95);
+     cursor: pointer;
+  transition: background-color 0.3s ease
+}
+
+ul li a:hover {
+  background-color: #8dff70;
+ 
+}
+
+.titulo_taller {
+    display: flex;
+    justify-content: center;
+    font-family: "Special Gothic Expanded One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(30, 0, 161);
+}
+
+.div1 {
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+    padding-right: 190px;
+    padding-left: 220px;
+    padding-bottom: 40px;
+    color: white;
+     font-family: "Special Gothic Expanded One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  
+}
+.introduccion{
+   line-height: 25px; /* SEPARACION ENTRE LINEAS */
+   padding-left: 215px;
+   padding-right: 215px;
+   padding-top: 50px;
+   padding-bottom: 50px;
+   border-radius: 2em;
+    display: flex;
+    align-items: center;
+    background: #000587;
+    background: linear-gradient(90deg, rgba(0, 5, 135, 1) 0%, rgba(14, 122, 176, 1) 50%, rgba(0, 5, 135, 1) 100%);  
+    background-color: #FFFFFF;	
+    position: relative;
+    box-shadow: 5px -5px 16px 2px #209CC1 /* ES PARA APLICAR SOMBRA AL ELEMENTO */
+
+}
+
+.div2 {
+    display: flex;
+    justify-content: center;
+    gap: 260px;
+    padding-bottom: 50px
+}
+
+footer {
+    background-color: rgb(51, 22, 179);
+    color: #ffffff;
+    padding: 25px;
+    font-family: "Special Gothic Expanded One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    gap: 20px;
+    display: flex;
+    
+}

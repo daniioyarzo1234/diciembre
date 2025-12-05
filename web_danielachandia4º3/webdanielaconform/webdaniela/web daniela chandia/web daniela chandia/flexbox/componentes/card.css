@@ -1,0 +1,56 @@
+main{
+font-family: "Momo Trust Display", sans-serif;
+}
+.card{
+    width: 250px;
+}
+.contenedor{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    max-width: 900px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+background: #8770b5;
+background: radial-gradient(circle, rgba(135, 112, 181, 1) 0%, rgba(105, 83, 83, 1) 100%);
+}
+.imagenes_secundarias{
+    display: flex;
+    height: 60px;
+    width: 60px;
+    gap: 2px;
+
+}
+.carrito{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+  
+}
+.btn{
+    width: 250px;
+    height: 75px;
+    font-size: 1em;
+    border-radius: 1%;
+   
+}
+.wishlist{
+    width: 65px;
+    height: 65px;
+}
+.precio_desc{
+    color: red;
+}
+.descuento{
+    border: 1px solid;
+    padding: 5px;
+    margin-left: 5px;
+    color: rgb(241, 241, 241);
+    background-color: red;
+}
+.precio_viejo{
+    text-decoration:line-through;
+}
+.div_2{
+    display: flex; 
+}

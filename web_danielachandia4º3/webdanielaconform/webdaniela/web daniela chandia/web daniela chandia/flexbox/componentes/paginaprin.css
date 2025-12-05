@@ -1,0 +1,85 @@
+body {
+    background-image: url(../imagenes/istockphoto-1322593478-612x612.jpg); /* IMAGEN DE FONDO, LA URL INDICA LA RUTA DE LA IMAGEN */
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.logo {
+    margin-top: 5px;
+    margin-bottom: 2px;
+    margin-left: 15px;
+
+}
+
+.imagen_logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.medio {
+    padding: 15px;
+    max-width: 850px;
+    margin: 0 auto;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    background: #000587;
+    background: linear-gradient(90deg, rgba(0, 5, 135, 1) 0%, rgba(10, 141, 207, 1) 51%, rgba(0, 5, 135, 1) 100%);
+    border-radius: 3em;
+}
+
+.medio h1 {
+    font-family: "BBH Sans Bartle", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+    text-align: center;
+}
+
+.medio p {
+    color: white;
+    margin-bottom: 3em;
+    text-align: center;
+}
+
+
+.btn {
+    border-radius: 1em;
+    padding: 25px;
+    width: 200px;
+    border: 1em;
+
+    border-color: rgb(17, 14, 158);
+    background-color: rgb(43, 206, 192);
+    color: rgba(17, 17, 116, 0.87);
+    font-family: "Momo Trust Display", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-decoration: none;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #adacb3;
+    transform: scale(1.2);
+}
+
+.boton {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

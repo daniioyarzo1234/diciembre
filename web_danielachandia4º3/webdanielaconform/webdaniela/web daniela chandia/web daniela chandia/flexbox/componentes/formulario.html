@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="formulario.css">
+</head>
+
+<body>
+    <header>
+        <section class="encabezado">
+
+            <div class="img_logo"><img src="../imagenes/logoct.png" alt="logocet30" width="70px"></div>
+            <p class="p"><strong>🛠️BIENVENIDOS A ESTA NUEVA AVENTURA, CONOZCAMOS JUNTOS LOS TALLERES!🛠️</strong></p>
+        </section>
+
+        <section class="nav">
+            <nav>
+                <ul>
+                    <li><a href="./pagina.html"><strong>HOME</strong></a>
+                    </li>
+                    <li><a href="./electricidad.html"><strong>ELECTRICIDAD</strong></a>
+                    </li>
+                    <li><a href="./hojalateria.html "><strong>HOJALATERIA</strong></a>
+                    </li>
+                    <li><a href="./carpinteria.html "><strong>CARPINTERIA</strong></a>
+                    </li>
+                    <li><a href="./ajuste.html"><strong>AJUSTE</strong></a>
+                    </li>
+                </ul>
+            </nav>
+        </section>
+    </header>
+
+    <main>
+        <h2 class="titulo_form"><strong>FORMULARIO DE CONTACTO</strong></h2>
+        
+        <form action="" class="form">
+            <fieldset>
+                <H2 class="titulo_form1"><strong>CONTACTATE CON NOSOTROS</strong></H2>
+                <H4 class="titulo_form1">Completa con tus datos personales</H4>
+
+                <div class="alinear">
+                    <div>
+                        <label for="nombre">Nombre</label>
+                        <input type="text" name="nombre" id="nombre">
+                    </div>
+
+                    <div>
+                        <label for="apellido">Apellido</label>
+                        <input type="text" name="apellido" id="apellido">
+                    </div>
+                    <div>
+                        <label for="edad">Fecha de nacimiento</label>
+                        <input type="date" name="edad" id="edad">
+                    </div>
+                    <div>
+                        <label for="dni"> Numero de documento</label>
+                        <input type="text" name="dni" id="dni">
+                    </div>
+                    <div>
+                        <label for="email">Email</label>
+                        <input type="email" name="email" id="email">
+                    </div>
+                    <div>
+                        <label for="numero">Numero telefonico</label>
+                        <input type="tel" name="numero" id="numero">
+                    </div>
+                    <div>
+                        <label for="ocupacion">Ocupacion</label>
+                        <select id="ocupacion" name="ocupacion" required>
+                            <option value="">Selecciona una opción</option>
+                            <option value="estudiante">Estudiante</option>
+                            <option value="profesor">Profesor</option>
+                            <option value="trabajador">Tutor/a</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="motivo">Motivo de contacto</label>
+                        <select id="motivo" name="motivo" required>
+                            <option value="">Selecciona una opción</option>
+                            <option value="inscripcion">Inscripción / Admisiones</option>
+                            <option value="informacion">Solicitud de información</option>
+                            <option value="reclamo">Reclamo o sugerencia</option>
+                            <option value="pago">Consultas administrativas / pagos</option>
+                            <option value="otros">Otros</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="mensaje">Dejanos tu mensaje</label> <br>
+                        <textarea id="mensaje" name="mensaje" required></textarea>
+                    </div>
+                </div>
+                <div class="btn">
+                    <button type="submit">Enviar</button>
+                </div>
+
+
+
+            </fieldset>
+        </form>
+
+    </main>
+
+    <footer>
+        <h4>REDES POR DONDE TAMBIEN PODES ENCONTRARNOS:</h4>
+        <a href="https://www.instagram.com/cet30cipo/?next=%2F"><img src="../imagenes/instagram.png" alt="instagram"
+                width="50px"></a>
+        <a href="https://www.youtube.com/@centrodeeducaciontecnicace9419"><img src="../imagenes/video.png" alt="youtube"
+                width="50px"></a>
+        <a href="mailto:cet30virtual@gmail.com"><img src="../imagenes/communication.png" alt="email" width="50px"></a>
+        <a href="./formulario.html"><img src="../imagenes/google-forms.png" alt="formulario" width="50px"></a>
+
+    </footer>
+</body>
+
+</html>

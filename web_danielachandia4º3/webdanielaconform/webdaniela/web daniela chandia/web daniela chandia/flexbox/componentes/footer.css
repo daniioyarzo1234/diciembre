@@ -1,0 +1,51 @@
+
+.nav_contenedor{
+    display: flex;
+    max-width: 1100px;
+    margin: 0 auto;
+    gap: 25px;
+}
+.nav_contenedor a{
+    text-decoration: none;
+    color: black;
+}
+ul{
+    padding: 0;
+    list-style: none;
+    
+}
+ul li{
+line-height:30px;
+}
+
+.email{
+    width: 200px;
+    height: 32px;
+
+}
+
+.suscribirse{
+    margin-top: 15px;
+    color: aliceblue;
+    border: 10px;
+    background-color: red;
+    width: 120px;
+    height: 40px;
+
+}
+
+.iconos_redes{
+    margin-top: 15px;
+    gap: 5px;
+    display: flex;
+}
+.iconos_redes img{
+    width: 30px;
+}
+
+.boton_arrepentimiento{
+color: aliceblue;
+width: 99px;
+border-radius: 15px;
+border: 10px;
+}
